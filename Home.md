@@ -1,5 +1,7 @@
 Welcome to the GliaRestAPI wiki!
 
+Written with Django Rest Framework:  Django Rest Framework is is an ORM that wraps a sqlite database.
+
 General overview of the API: 
 
 The base API can be found here:
